@@ -106,7 +106,7 @@ Stage 3 -> Click on runstage3.bat
 | `Ng Shi Hao` | `ShiHao_branch` | `https://github.com/Waaveee/SC2002-Turn-based-Restaurant-Assignment/tree/ShiHao_branch/ai-history` |
 | `Shetty Vivaan Shashidhara` | `Vivaan_Branch` | `https://github.com/Waaveee/SC2002-Turn-based-Restaurant-Assignment/tree/Vivaan_Branch/ai-history` |
 | `Thang Jing Min` | `Jm_Branch` | `https://github.com/Waaveee/SC2002-Turn-based-Restaurant-Assignment/tree/Jm_Branch/ai-history` |
-| `Timothy Quek Jun Yu` | `Timothy` | `https://github.com/Waaveee/SC2002-Turn-based-Restaurant-Assignment/blob/Timothy/ai-history` |
+| `Timothy Quek Jun Yu` | `Timothy` | `https://github.com/Waaveee/SC2002-Turn-based-Restaurant-Assignment/tree/Timothy/ai-history` |
 ---
 
 ## 4. Recorded Video Presentation Timestamps
